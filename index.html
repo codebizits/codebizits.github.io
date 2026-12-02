@@ -1,0 +1,1272 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>3D玉藩团之3极乐鉴定_策驰影院_3D国风动画品牌官网</title>
+<meta name="description" content="策驰影院3D玉藩团之3极乐鉴定官方网站，专注3D国风动画原创内容与创作者社区，提供高清正版精品内容与深度幕后解析。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2313121a'/%3E%3Cpath d='M32 10 40 28 58 30 44 43 48 61 32 51 16 61 20 43 6 30 24 28Z' fill='%23ff4d6d'/%3E%3C/svg%3E">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{
+--ink:#14121c;
+--ink2:#211e2c;
+--ink3:#2d2939;
+--red:#ff4d6d;
+--gold:#f5c76e;
+--jade:#5fd6b4;
+--paper:#f4f1ea;
+--mute:#a29cae;
+--line:rgba(255,255,255,.1);
+}
+html{scroll-behavior:smooth;scroll-padding-top:104px}
+body{
+font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+background:var(--ink);color:var(--paper);line-height:1.75;
+-webkit-font-smoothing:antialiased;overflow-x:hidden;
+}
+img,svg{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+h1,h2,h3{line-height:1.3;font-weight:800}
+h2{font-size:clamp(24px,3vw,34px);letter-spacing:.5px}
+h3{font-size:clamp(17px,1.8vw,20px)}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12px;letter-spacing:3px;text-transform:uppercase;color:var(--gold);font-weight:700}
+.eyebrow::before{content:"";width:26px;height:2px;background:var(--red)}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;flex-wrap:wrap;margin-bottom:34px}
+.sec-head p{color:var(--mute);font-size:14px;max-width:520px}
+section{padding:76px 0;position:relative}
+/* ===== 吸顶公告+页头 ===== */
+.sticky-shell{position:sticky;top:0;z-index:120}
+.notice{
+background:linear-gradient(90deg,#3a0f1e,#5a1230 45%,#2b0d18);
+font-size:13px;padding:9px 0;border-bottom:1px solid rgba(255,77,109,.35);
+}
+.notice .wrap{display:flex;align-items:center;gap:12px;overflow:hidden}
+.notice-tag{
+flex:none;background:var(--red);color:#fff;font-size:11px;font-weight:800;
+padding:2px 9px;border-radius:3px;letter-spacing:1px;
+}
+.notice-track{display:flex;gap:38px;white-space:nowrap;animation:slide 30s linear infinite}
+.notice-track span{color:#ffd9e1;opacity:.92}
+.notice-track b{color:var(--gold)}
+@keyframes slide{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+header{
+background:rgba(20,18,28,.9);backdrop-filter:blur(14px);
+border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;gap:26px;height:66px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:900;font-size:18px;letter-spacing:.5px;flex:none}
+.logo-mark{
+width:34px;height:34px;border-radius:9px;flex:none;
+background:linear-gradient(135deg,var(--red),#8a1b46);
+display:grid;place-items:center;font-size:15px;color:#fff;
+box-shadow:0 0 0 1px rgba(255,255,255,.15) inset;
+}
+.logo small{display:block;font-size:9px;letter-spacing:4px;color:var(--mute);font-weight:600}
+.menu{display:flex;gap:4px;margin-left:6px}
+.menu a{
+font-size:14px;padding:8px 12px;border-radius:7px;color:#cfc9dc;transition:.22s;
+}
+.menu a:hover{color:#fff;background:rgba(255,255,255,.07)}
+.nav-tools{display:flex;align-items:center;gap:10px;margin-left:auto}
+.search{
+display:flex;align-items:center;background:rgba(255,255,255,.07);
+border:1px solid var(--line);border-radius:9px;padding:0 10px;height:38px;
+transition:.25s;width:206px;
+}
+.search:focus-within{border-color:var(--red);background:rgba(255,77,109,.08);width:240px}
+.search input{background:none;border:none;outline:none;color:#fff;font-size:13px;width:100%;padding:0 6px}
+.search input::placeholder{color:#8a8296}
+.search button{color:var(--mute);font-size:15px;line-height:1}
+.btn{
+display:inline-flex;align-items:center;justify-content:center;gap:7px;
+padding:10px 20px;border-radius:9px;font-size:14px;font-weight:700;
+transition:.22s;white-space:nowrap;
+}
+.btn-red{background:linear-gradient(135deg,var(--red),#d92b50);color:#fff;box-shadow:0 8px 22px -10px rgba(255,77,109,.8)}
+.btn-red:hover{transform:translateY(-2px);box-shadow:0 12px 26px -10px rgba(255,77,109,.95)}
+.btn-ghost{border:1px solid rgba(255,255,255,.26);color:#efeaf6}
+.btn-ghost:hover{background:rgba(255,255,255,.09);border-color:rgba(255,255,255,.5)}
+.burger{display:none;width:40px;height:40px;border-radius:8px;border:1px solid var(--line);place-items:center}
+.burger span{display:block;width:17px;height:2px;background:#fff;position:relative;transition:.2s}
+.burger span::before,.burger span::after{content:"";position:absolute;left:0;width:17px;height:2px;background:#fff;transition:.2s}
+.burger span::before{top:-5px}.burger span::after{top:5px}
+.mobile-menu{display:none;border-top:1px solid var(--line);background:var(--ink2)}
+.mobile-menu.open{display:block}
+.mobile-menu a{display:block;padding:13px 4vw;font-size:15px;border-bottom:1px solid rgba(255,255,255,.05);color:#d8d2e4}
+/* ===== HERO ===== */
+.hero{padding:64px 0 78px;overflow:hidden}
+.hero::before{
+content:"";position:absolute;inset:0;z-index:0;pointer-events:none;
+background:
+radial-gradient(600px 340px at 84% 8%,rgba(255,77,109,.16),transparent 65%),
+radial-gradient(520px 320px at 6% 74%,rgba(95,214,180,.1),transparent 70%);
+}
+.hero-grid{
+position:relative;z-index:1;display:grid;grid-template-columns:5fr 5fr;
+gap:48px;align-items:center;
+}
+.hero h1{font-size:clamp(38px,5.6vw,68px);letter-spacing:-1px;margin:18px 0 20px}
+.hero h1 .hl{
+background:linear-gradient(100deg,var(--red),var(--gold));
+-webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.hero-sub{font-size:clamp(15px,1.5vw,17px);color:#c7c0d4;margin-bottom:16px;max-width:540px}
+.hero-intro{font-size:14px;color:var(--mute);border-left:2px solid var(--red);padding-left:16px;margin-bottom:26px;max-width:540px}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:32px}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;border-top:1px solid var(--line);padding-top:22px;max-width:540px}
+.stat b{display:block;font-size:clamp(22px,2.6vw,30px);color:var(--gold);font-weight:900;letter-spacing:-.5px}
+.stat span{font-size:12px;color:var(--mute);letter-spacing:.6px}
+.hero-visual{position:relative}
+.hero-visual .frame{
+border-radius:18px;overflow:hidden;border:1px solid rgba(255,255,255,.14);
+box-shadow:0 40px 80px -40px rgba(0,0,0,.95);position:relative;
+}
+.hero-visual img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.play-badge{
+position:absolute;inset:0;display:grid;place-items:center;
+background:linear-gradient(180deg,rgba(10,8,16,.05),rgba(10,8,16,.55));
+}
+.play-btn{
+width:74px;height:74px;border-radius:50%;background:rgba(255,255,255,.92);
+display:grid;place-items:center;transition:.25s;box-shadow:0 12px 34px rgba(0,0,0,.5);
+}
+.play-btn::after{content:"";margin-left:5px;border-left:19px solid var(--ink);border-top:12px solid transparent;border-bottom:12px solid transparent}
+.play-btn:hover{transform:scale(1.09);background:var(--red)}
+.play-btn:hover::after{border-left-color:#fff}
+.hero-cap{
+position:absolute;left:16px;bottom:14px;font-size:12px;color:#fff;
+background:rgba(10,8,16,.6);border:1px solid rgba(255,255,255,.2);
+padding:5px 12px;border-radius:20px;backdrop-filter:blur(6px);
+}
+.hero-float{
+position:absolute;right:-14px;top:-16px;background:var(--gold);color:#251a06;
+font-size:12px;font-weight:800;padding:8px 14px;border-radius:8px;
+transform:rotate(3deg);box-shadow:0 10px 24px -10px rgba(0,0,0,.8);
+}
+/* ===== 焦点内容 S3 ===== */
+.section-alt{background:var(--ink2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.focus-grid{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:30px}
+.focus-main{border-radius:16px;overflow:hidden;border:1px solid var(--line);background:var(--ink3)}
+.focus-main img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.focus-body{padding:24px 26px 26px}
+.focus-body h3{font-size:clamp(19px,2.2vw,25px);margin:10px 0 10px}
+.focus-body p{color:#bdb6cb;font-size:14px;margin-bottom:16px}
+.tag-row{display:flex;gap:8px;flex-wrap:wrap}
+.tag{font-size:11px;padding:3px 10px;border-radius:20px;background:rgba(255,77,109,.13);color:#ff8fa3;border:1px solid rgba(255,77,109,.3)}
+.tag.jade{background:rgba(95,214,180,.1);color:var(--jade);border-color:rgba(95,214,180,.32)}
+.tag.gold{background:rgba(245,199,110,.1);color:var(--gold);border-color:rgba(245,199,110,.3)}
+.meta-row{display:flex;align-items:center;gap:14px;font-size:12px;color:var(--mute);flex-wrap:wrap}
+.meta-row .dot{width:3px;height:3px;border-radius:50%;background:var(--mute)}
+.focus-list{display:flex;flex-direction:column;gap:0;background:var(--ink3);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.fl-item{display:flex;gap:14px;padding:18px 20px;border-bottom:1px solid rgba(255,255,255,.06);transition:.2s}
+.fl-item:last-child{border-bottom:none}
+.fl-item:hover{background:rgba(255,255,255,.04)}
+.fl-num{font-size:24px;font-weight:900;color:var(--ink);-webkit-text-stroke:1px var(--red);line-height:1;flex:none;width:34px}
+.fl-item h4{font-size:15px;margin-bottom:5px;font-weight:700}
+.fl-item p{font-size:12.5px;color:var(--mute);line-height:1.6}
+/* ===== 视频列表 S3/视频区 ===== */
+.vlist{display:flex;flex-direction:column;gap:14px}
+.vcard{
+display:grid;grid-template-columns:180px minmax(0,1fr) auto;gap:20px;
+background:var(--ink3);border:1px solid var(--line);border-radius:14px;
+padding:14px;transition:.25s;align-items:center;
+}
+.vcard:hover{transform:translateY(-3px);border-color:rgba(255,77,109,.45);box-shadow:0 20px 40px -28px #000}
+.vcard img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:9px}
+.vcard h3{font-size:16px;margin-bottom:6px}
+.vcard p{font-size:13px;color:var(--mute);margin-bottom:9px}
+.vcard .meta-row{margin-top:4px}
+.v-actions{display:flex;flex-direction:column;gap:8px;align-items:stretch;min-width:104px}
+.icon-btn{
+display:inline-flex;align-items:center;justify-content:center;gap:6px;
+font-size:12.5px;padding:7px 12px;border-radius:8px;
+border:1px solid var(--line);background:rgba(255,255,255,.03);transition:.2s;color:#d9d3e6;
+}
+.icon-btn:hover{background:rgba(255,77,109,.14);border-color:rgba(255,77,109,.5);color:#fff}
+.icon-btn.active{background:rgba(255,77,109,.2);border-color:var(--red);color:#ff9db1}
+/* ===== 关键词解析 ===== */
+.explain{
+background:linear-gradient(180deg,var(--ink2),var(--ink));
+border-top:1px solid var(--line);
+}
+.explain-grid{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:44px}
+.explain p{color:#c5bed2;font-size:15px;margin-bottom:16px}
+.explain h3{margin:30px 0 12px;color:#fff;display:flex;align-items:center;gap:10px}
+.explain h3::before{content:"";width:8px;height:8px;background:var(--red);transform:rotate(45deg);flex:none}
+.side-card{
+background:var(--ink3);border:1px solid var(--line);border-radius:14px;
+padding:22px;margin-bottom:18px;
+}
+.side-card h4{font-size:14px;color:var(--gold);letter-spacing:1px;margin-bottom:12px}
+.side-card ul{list-style:none;display:flex;flex-direction:column;gap:10px}
+.side-card li{font-size:13px;color:#b8b1c6;display:flex;gap:9px;line-height:1.6}
+.side-card li::before{content:"◆";color:var(--red);font-size:9px;line-height:1.9;flex:none}
+.compare{width:100%;border-collapse:collapse;font-size:13px;margin:8px 0 6px}
+.compare th,.compare td{padding:9px 8px;text-align:left;border-bottom:1px solid rgba(255,255,255,.08)}
+.compare th{color:var(--gold);font-size:12px;letter-spacing:.5px;font-weight:700}
+.compare td{color:#bdb6cb}
+.compare td:last-child{color:var(--jade)}
+/* ===== 专题 ===== */
+.topic-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.topic{
+background:var(--ink3);border:1px solid var(--line);border-radius:14px;overflow:hidden;
+display:flex;flex-direction:column;transition:.25s;
+}
+.topic:hover{transform:translateY(-4px);border-color:rgba(245,199,110,.4)}
+.topic img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.topic-body{padding:18px 20px 20px;display:flex;flex-direction:column;flex:1}
+.topic-body h3{font-size:17px;margin:8px 0 8px}
+.topic-body > p{font-size:12.5px;color:var(--mute);margin-bottom:12px}
+.topic-items{list-style:none;display:flex;flex-direction:column;gap:7px;margin-bottom:14px;flex:1}
+.topic-items li{font-size:12.5px;color:#c2bbcf;display:flex;gap:8px;line-height:1.55}
+.topic-items li::before{content:"›";color:var(--red);font-weight:900;flex:none}
+.status{font-size:11px;color:var(--jade);display:inline-flex;align-items:center;gap:6px}
+.status::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--jade);box-shadow:0 0 8px var(--jade)}
+/* ===== 作者区 双列简介 ===== */
+.author-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.author{
+background:var(--ink3);border:1px solid var(--line);border-radius:14px;
+padding:22px;display:flex;gap:18px;transition:.25s;align-items:flex-start;
+}
+.author:hover{border-color:rgba(95,214,180,.45);background:#302b3d}
+.avatar{width:58px;height:58px;border-radius:14px;flex:none;display:grid;place-items:center;font-size:22px;font-weight:900;color:#161320;box-shadow:0 0 0 3px rgba(255,255,255,.07)}
+.author h3{font-size:17px;display:flex;align-items:center;gap:8px;margin-bottom:4px}
+.role-tag{font-size:10.5px;font-weight:700;padding:2px 8px;border-radius:20px;background:rgba(245,199,110,.15);color:var(--gold);border:1px solid rgba(245,199,110,.3)}
+.author .field{font-size:12px;color:var(--red);margin-bottom:8px;letter-spacing:.5px}
+.author p{font-size:12.5px;color:#b3acc1;line-height:1.7}
+.author .nums{display:flex;gap:16px;margin-top:10px;font-size:11.5px;color:var(--mute)}
+.author .nums b{color:#fff;font-size:13px}
+.abtn{margin-top:10px;font-size:12px;color:var(--jade);border-bottom:1px dashed rgba(95,214,180,.5);align-self:flex-start}
+/* ===== 评价区 引用摘录 ===== */
+.quote-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.quote{
+background:var(--ink3);border:1px solid var(--line);border-radius:14px;padding:24px;
+position:relative;
+}
+.quote::before{
+content:"“";position:absolute;top:6px;left:16px;font-size:60px;
+color:rgba(255,77,109,.22);font-family:Georgia,serif;line-height:1;
+}
+.quote p{font-size:14px;color:#cdc6da;position:relative;z-index:1;margin:16px 0 16px;line-height:1.8}
+.quote-foot{display:flex;align-items:center;gap:10px;border-top:1px solid rgba(255,255,255,.07);padding-top:13px}
+.q-avatar{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font-size:13px;font-weight:800;color:#15121c;flex:none}
+.quote-foot b{font-size:13px;display:block}
+.quote-foot span{font-size:11px;color:var(--mute)}
+.stars{margin-left:auto;color:var(--gold);font-size:12px;letter-spacing:2px}
+/* ===== 榜单/图文索引 ===== */
+.rank-wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:30px}
+.rank-card{background:var(--ink3);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.rank-card header{padding:18px 22px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center}
+.rank-card header h3{font-size:16px}
+.rank-card header span{font-size:11px;color:var(--mute)}
+.rank-list{list-style:none}
+.rank-list li{display:flex;gap:12px;padding:13px 22px;border-bottom:1px solid rgba(255,255,255,.05);align-items:center;font-size:13px}
+.rank-list li:last-child{border-bottom:none}
+.rank-list .rk{width:20px;font-weight:900;color:var(--mute);font-size:13px;flex:none}
+.rank-list li:nth-child(1) .rk,.rank-list li:nth-child(2) .rk,.rank-list li:nth-child(3) .rk{color:var(--red)}
+.rank-list .t{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:#ddd7e8}
+.rank-list .n{color:var(--mute);font-size:11.5px;flex:none}
+.index-list{display:flex;flex-direction:column;gap:14px}
+.idx{
+display:flex;gap:16px;background:var(--ink3);border:1px solid var(--line);
+border-radius:12px;padding:14px;transition:.22s;align-items:center;
+}
+.idx:hover{border-color:rgba(255,77,109,.45);transform:translateX(4px)}
+.idx img{width:112px;aspect-ratio:16/10;object-fit:cover;border-radius:8px;flex:none}
+.idx h4{font-size:14px;margin-bottom:5px}
+.idx p{font-size:12px;color:var(--mute);line-height:1.6}
+/* ===== FAQ ===== */
+.faq-wrap{display:grid;grid-template-columns:320px minmax(0,1fr);gap:40px;align-items:start}
+.faq-side h2{margin-bottom:14px}
+.faq-side p{color:var(--mute);font-size:14px;margin-bottom:20px}
+details{
+background:var(--ink3);border:1px solid var(--line);border-radius:11px;
+margin-bottom:11px;overflow:hidden;transition:.2s;
+}
+details[open]{border-color:rgba(245,199,110,.4)}
+summary{
+padding:16px 20px;font-size:14.5px;font-weight:700;cursor:pointer;
+list-style:none;display:flex;justify-content:space-between;gap:14px;align-items:center;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:19px;color:var(--red);font-weight:400;flex:none;transition:.2s}
+details[open] summary::after{transform:rotate(45deg)}
+details .ans{padding:0 20px 18px;font-size:13.5px;color:#b9b2c7;line-height:1.8}
+/* ===== 动态/合作 ===== */
+.news-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.news{background:var(--ink3);border:1px solid var(--line);border-radius:13px;padding:22px;transition:.22s}
+.news:hover{transform:translateY(-3px);border-color:rgba(95,214,180,.4)}
+.news .date{font-size:11.5px;color:var(--gold);letter-spacing:1px;margin-bottom:9px}
+.news h3{font-size:15.5px;margin-bottom:8px;line-height:1.5}
+.news p{font-size:12.5px;color:var(--mute)}
+.partner-row{
+display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:34px;
+}
+.partner{
+border:1px dashed rgba(255,255,255,.16);border-radius:11px;padding:20px 12px;
+text-align:center;font-size:13px;color:#b6afc4;transition:.22s;
+}
+.partner:hover{border-color:var(--jade);color:#fff;background:rgba(95,214,180,.06)}
+.partner b{display:block;font-size:16px;color:#fff;margin-bottom:4px;letter-spacing:1px}
+/* ===== 投稿 CTA ===== */
+.cta{
+margin:0 auto;width:min(1180px,92vw);background:
+linear-gradient(120deg,#3b1020,#1e1a2a 55%,#122a26);
+border:1px solid rgba(255,77,109,.3);border-radius:20px;padding:46px 40px;
+display:flex;align-items:center;justify-content:space-between;gap:32px;flex-wrap:wrap;
+position:relative;overflow:hidden;
+}
+.cta::after{
+content:"";position:absolute;right:-60px;top:-60px;width:240px;height:240px;
+border-radius:50%;background:radial-gradient(circle,rgba(255,77,109,.35),transparent 70%);
+}
+.cta h2{margin-bottom:10px}
+.cta p{color:#c2bbcf;font-size:14px;max-width:560px}
+.cta-actions{display:flex;gap:12px;flex-wrap:wrap;position:relative;z-index:1}
+/* ===== 页脚 ===== */
+footer{background:#0d0b13;border-top:1px solid var(--line);padding:56px 0 0;margin-top:20px}
+.foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:34px;padding-bottom:40px}
+.foot-grid h4{font-size:13px;color:#fff;margin-bottom:14px;letter-spacing:1px}
+.foot-grid ul{list-style:none;display:flex;flex-direction:column;gap:9px}
+.foot-grid li a,.foot-grid li{font-size:12.5px;color:var(--mute);transition:.2s}
+.foot-grid li a:hover{color:var(--red)}
+.foot-brand p{font-size:12.5px;color:var(--mute);margin-top:14px;max-width:320px;line-height:1.8}
+.foot-bottom{
+border-top:1px solid rgba(255,255,255,.07);padding:20px 0;
+display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
+font-size:12px;color:#7d7589;
+}
+.foot-bottom .links{display:flex;gap:16px;flex-wrap:wrap}
+.foot-bottom a:hover{color:#fff}
+/* ===== 回到顶部 ===== */
+.top-btn{
+position:fixed;right:22px;bottom:26px;width:46px;height:46px;border-radius:12px;
+background:var(--red);color:#fff;display:grid;place-items:center;font-size:18px;
+box-shadow:0 12px 28px -10px rgba(255,77,109,.9);z-index:130;
+opacity:0;pointer-events:none;transform:translateY(14px);transition:.25s;
+}
+.top-btn.show{opacity:1;pointer-events:auto;transform:translateY(0)}
+/* ===== 弹窗/Toast ===== */
+.modal{
+position:fixed;inset:0;z-index:200;display:none;place-items:center;padding:20px;
+background:rgba(8,6,12,.78);backdrop-filter:blur(6px);
+}
+.modal.open{display:grid}
+.modal-box{
+background:var(--ink2);border:1px solid rgba(255,255,255,.16);border-radius:16px;
+width:min(460px,100%);padding:28px;position:relative;box-shadow:0 40px 90px -30px #000;
+}
+.modal-box h3{font-size:19px;margin-bottom:8px}
+.modal-box p{font-size:13px;color:var(--mute);margin-bottom:18px;line-height:1.7}
+.modal-box textarea,.modal-box input{
+width:100%;background:rgba(255,255,255,.05);border:1px solid var(--line);
+border-radius:9px;padding:11px 13px;color:#fff;font-size:13.5px;outline:none;
+font-family:inherit;margin-bottom:12px;resize:vertical;
+}
+.modal-box textarea:focus,.modal-box input:focus{border-color:var(--red)}
+.modal-close{position:absolute;top:14px;right:16px;font-size:20px;color:var(--mute);line-height:1}
+.modal-close:hover{color:#fff}
+.share-row{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:6px}
+.share-row button{font-size:12.5px;padding:8px 16px;border-radius:8px;border:1px solid var(--line);background:rgba(255,255,255,.04)}
+.share-row button:hover{border-color:var(--red);color:#ff9db1}
+.toast{
+position:fixed;left:50%;bottom:34px;transform:translateX(-50%) translateY(20px);
+background:#fff;color:#161320;font-size:13px;font-weight:700;padding:11px 22px;
+border-radius:30px;z-index:300;opacity:0;pointer-events:none;transition:.28s;
+box-shadow:0 16px 40px -14px rgba(0,0,0,.7);
+}
+.toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+/* ==== 响应式 ==== */
+@media(max-width:1000px){
+.hero-grid{grid-template-columns:1fr;gap:34px}
+.hero-visual{order:-1}
+.focus-grid{grid-template-columns:1fr}
+.explain-grid{grid-template-columns:1fr}
+.topic-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.rank-wrap{grid-template-columns:1fr}
+.faq-wrap{grid-template-columns:1fr;gap:20px}
+.news-grid{grid-template-columns:1fr}
+.foot-grid{grid-template-columns:1fr 1fr}
+.menu{display:none}
+.burger{display:grid}
+.search{width:150px}
+.search:focus-within{width:180px}
+}
+@media(max-width:720px){
+section{padding:52px 0}
+.hero{padding:40px 0 56px}
+.vcard{grid-template-columns:1fr;gap:12px}
+.vcard img{aspect-ratio:16/9}
+.v-actions{flex-direction:row;flex-wrap:wrap}
+.v-actions .icon-btn{flex:1}
+.topic-grid,.author-grid,.quote-grid,.partner-row{grid-template-columns:1fr}
+.partner-row{grid-template-columns:1fr 1fr}
+.idx{flex-direction:column;align-items:flex-start}
+.idx img{width:100%;aspect-ratio:16/9}
+.cta{padding:32px 22px}
+.nav-tools .search{display:none}
+.foot-grid{grid-template-columns:1fr}
+.notice-track{animation-duration:22s}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="sticky-shell">
+  <div class="notice">
+    <div class="wrap">
+      <span class="notice-tag">官方发布</span>
+      <div class="notice-track">
+        <span><b>《3D玉藩团之3极乐鉴定》</b>第 4 季「玉魄篇」高清正版上线，策驰影院官网独家首播</span>
+        <span>创作挑战赛 <b>#我的玉藩团同人</b> 开启报名，投稿截止 12 月 20 日</span>
+        <span>品牌年度影像白皮书发布，创作者社区新增 12 项实用工具</span>
+        <span>《3D玉藩团之3极乐鉴定》官方周边数字藏品开放领取</span>
+        <span><b>《3D玉藩团之3极乐鉴定》</b>第 4 季「玉魄篇」高清正版上线，策驰影院官网独家首播</span>
+        <span>创作挑战赛 <b>#我的玉藩团同人</b> 开启报名，投稿截止 12 月 20 日</span>
+        <span>品牌年度影像白皮书发布，创作者社区新增 12 项实用工具</span>
+        <span>《3D玉藩团之3极乐鉴定》官方周边数字藏品开放领取</span>
+      </div>
+    </div>
+  </div>
+  <header>
+    <div class="wrap">
+      <div class="nav">
+        <a href="#top" class="logo">
+          <span class="logo-mark">玉</span>
+          <span>策驰影院<small>YUCHI STUDIO</small></span>
+        </a>
+        <nav class="menu">
+          <a href="#focus">焦点内容</a>
+          <a href="#videos">视频专区</a>
+          <a href="#explain">品牌解析</a>
+          <a href="#topics">专题企划</a>
+          <a href="#authors">创作者</a>
+          <a href="#voices">用户口碑</a>
+          <a href="#faq">帮助</a>
+        </nav>
+        <div class="nav-tools">
+          <div class="search">
+            <input type="search" id="searchInput" placeholder="搜索作品 / 创作者" aria-label="站内搜索">
+            <button type="button" id="searchBtn" aria-label="搜索">⌕</button>
+          </div>
+          <button class="btn btn-red" data-modal="submitModal">投稿入口</button>
+          <button class="burger" id="burger" aria-label="打开菜单"><span></span></button>
+        </div>
+      </div>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#focus">焦点内容</a>
+      <a href="#videos">视频专区</a>
+      <a href="#explain">品牌解析</a>
+      <a href="#topics">专题企划</a>
+      <a href="#authors">创作者</a>
+      <a href="#voices">用户口碑</a>
+      <a href="#ranking">榜单索引</a>
+      <a href="#news">企业动态</a>
+      <a href="#faq">常见问题</a>
+    </div>
+  </header>
+</div>
+
+<main id="top">
+
+<!-- ===== 首屏 ===== -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">原创 · 正版 · 高清</span>
+      <h1>3D玉藩团之3极乐鉴定<span class="hl">策驰影院</span></h1>
+      <p class="hero-sub">国风 3D 动画品牌的官方网站。我们以原创内容为核心，为创作者与企业搭建高品质内容生态。</p>
+      <p class="hero-intro">作为深耕国风三维动画垂直领域的品牌，策驰影院持续运营原创系列《3D玉藩团之3极乐鉴定》，用专业制作与长期陪伴，把每一帧做成值得反复观看的精品内容。</p>
+      <div class="hero-actions">
+        <button class="btn btn-red" data-modal="submitModal">立即报名创作挑战</button>
+        <a href="#videos" class="btn btn-ghost">进入视频专区</a>
+        <a href="#explain" class="btn btn-ghost">了解品牌</a>
+      </div>
+      <div class="stats">
+        <div class="stat"><b>1,280+</b><span>原创作品累计</span></div>
+        <div class="stat"><b>96.4%</b><span>正版内容好评率</span></div>
+        <div class="stat"><b>87万</b><span>社区创作者规模</span></div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <span class="hero-float">第 4 季 玉魄篇 · 独家首播</span>
+      <div class="frame">
+        <img alt="《3D玉藩团之3极乐鉴定》玉魄篇主视觉：玉色藩旗与三维光影长廊" src="data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 600'%3E%3Cdefs%3E%3ClinearGradient id='bg' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23171224'/%3E%3Cstop offset='.55' stop-color='%23320f24'/%3E%3Cstop offset='1' stop-color='%230e1f22'/%3E%3C/linearGradient%3E%3ClinearGradient id='jade' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%235fd6b4'/%3E%3Cstop offset='1' stop-color='%2323877a'/%3E%3C/linearGradient%3E%3ClinearGradient id='red' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23ff4d6d'/%3E%3Cstop offset='1' stop-color='%23a3183c'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='800' height='600' fill='url(%23bg)'/%3E%3Cg opacity='.55'%3E%3Cpath d='M0 470 L800 400 L800 600 L0 600Z' fill='%231a1220'/%3E%3Cpath d='M0 512 L800 452 L800 600 L0 600Z' fill='%23120e1a'/%3E%3C/g%3E%3Cg%3E%3Ccircle cx='620' cy='150' r='78' fill='none' stroke='%23f5c76e' stroke-opacity='.5' stroke-width='2'/%3E%3Ccircle cx='620' cy='150' r='52' fill='none' stroke='%23f5c76e' stroke-opacity='.35' stroke-width='1.5'/%3E%3Ccircle cx='620' cy='150' r='24' fill='url(%23red)' opacity='.85'/%3E%3C/g%3E%3Cg%3E%3Cpath d='M120 470 L200 210 L280 470Z' fill='url(%23jade)' opacity='.75'/%3E%3Cpath d='M210 470 L285 240 L360 470Z' fill='url(%23red)' opacity='.7'/%3E%3Cpath d='M300 470 L360 290 L420 470Z' fill='%233d3552'/%3E%3C/g%3E%3Cg stroke='%23ffffff' stroke-opacity='.18' stroke-width='1'%3E%3Cpath d='M60 520 L740 470'/%3E%3Cpath d='M60 545 L740 495'/%3E%3C/g%3E%3Cg fill='%23f5c76e' opacity='.9'%3E%3Ccircle cx='150' cy='120' r='3'/%3E%3Ccircle cx='240' cy='88' r='2'/%3E%3Ccircle cx='420' cy='110' r='2.5'/%3E%3Ccircle cx='500' cy='70' r='2'/%3E%3C/g%3E%3Cg fill='%23ffffff' opacity='.7' font-family='sans-serif'%3E%3Ctext x='64' y='96' font-size='19' letter-spacing='6'%3E3D · YUFAN TUAN%3C/text%3E%3Ctext x='64' y='132' font-size='34' font-weight='bold' letter-spacing='3'%3E玉魄篇%3C/text%3E%3C/g%3E%3C/svg%3E">
+        <div class="play-badge"><button class="play-btn" aria-label="播放主视觉预告" data-modal="shareModal"></button></div>
+        <span class="hero-cap">主视觉 · 玉魄长廊 · 4K 高清</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== S3 焦点内容 ===== -->
+<section id="focus" class="section-alt">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <span class="eyebrow">Focus 焦点推荐</span>
+        <h2>本周焦点：3D玉藩团之3极乐鉴定 精品内容首选</h2>
+      </div>
+      <p>由策驰影院官网编辑部与创作者社区共同推荐，覆盖剧情解析、幕后制作与同人创作三大方向。</p>
+    </div>
+    <div class="focus-grid">
+      <article class="focus-main">
+        <img alt="《3D玉藩团之3极乐鉴定》玉魄篇第三集剧情解析封面：夜色玉殿与三维粒子光效" src="data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 960 540'%3E%3Cdefs%3E%3ClinearGradient id='a' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23101625'/%3E%3Cstop offset='1' stop-color='%23301a2b'/%3E%3C/linearGradient%3E%3ClinearGradient id='b' x1='0' y1='1' x2='1' y2='0'%3E%3Cstop offset='0' stop-color='%235fd6b4'/%3E%3Cstop offset='1' stop-color='%23ff4d6d'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='960' height='540' fill='url(%23a)'/%3E%3Cg opacity='.5'%3E%3Cpath d='M0 400 Q240 300 480 380 T960 340 L960 540 L0 540Z' fill='%231d1522'/%3E%3C/g%3E%3Cg%3E%3Crect x='120' y='150' width='180' height='250' rx='6' fill='none' stroke='%23f5c76e' stroke-opacity='.5' stroke-width='2'/%3E%3Crect x='150' y='190' width='120' height='170' fill='%23ff4d6d' opacity='.18'/%3E%3Crect x='360' y='110' width='150' height='290' rx='6' fill='none' stroke='%235fd6b4' stroke-opacity='.5' stroke-width='2'/%3E%3Crect x='384' y='150' width='102' height='210' fill='%235fd6b4' opacity='.14'/%3E%3C/g%3E%3Cg fill='none' stroke='url(%23b)' stroke-width='2' opacity='.8'%3E%3Ccircle cx='700' cy='210' r='70'/%3E%3Ccircle cx='700' cy='210' r='44'/%3E%3Cpath d='M700 140 L700 280 M630 210 L770 210' stroke-opacity='.35'/%3E%3C/g%3E%3Cg fill='%23ffffff' opacity='.85' font-family='sans-serif'%3E%3Ctext x='70' y='92' font-size='17' letter-spacing='5' fill='%23f5c76e'%3E焦点 · 剧情解析%3C/text%3E%3Ctext x='70' y='134' font-size='30' font-weight='bold'%3E玉魄篇第三集：%3C/text%3E%3Ctext x='70' y='174' font-size='30' font-weight='bold'%3E一场关于「证据」的追逐%3C/text%3E%3C/g%3E%3C/svg%3E">
+        <div class="focus-body">
+          <div class="tag-row"><span class="tag">剧情解析</span><span class="tag jade">幕后制作</span><span class="tag gold">4K 高清</span></div>
+          <h3>玉魄篇第三集：一场关于「证据」的追逐</h3>
+          <p>藩团在极乐鉴定中所面对的并非单纯的胜负，而是关于信任与判断的博弈。本期聚焦三维镜头调度与国风配色的细节，拆解策驰影院原创团队如何用光影讲清一个复杂线索。</p>
+          <div class="meta-row">
+            <span>玉见工作室</span><span class="dot"></span><span>32.8 万播放</span><span class="dot"></span><span>1.6 万点赞</span>
+          </div>
+          <div class="hero-actions" style="margin:16px 0 0">
+            <button class="btn btn-red" data-modal="commentModal">评论</button>
+            <button class="icon-btn" data-like>♡ 点赞 <b data-count="1290">1290</b></button>
+            <button class="icon-btn" data-modal="shareModal">分享</button>
+          </div>
+        </div>
+      </article>
+      <div class="focus-list">
+        <div class="fl-item">
+          <span class="fl-num">01</span>
+          <div><h4>极乐鉴定的叙事结构：三条线索如何在一个镜头里交汇</h4><p>专业编剧视角拆解双线并行的节奏控制，附时间轴对照笔记。</p></div>
+        </div>
+        <div class="fl-item">
+          <span class="fl-num">02</span>
+          <div><h4>玉藩团角色设定再考：纹样与身份等级的隐性规则</h4><p>服装组访谈实录，从十二种玉色纹样看懂藩团内部秩序。</p></div>
+        </div>
+        <div class="fl-item">
+          <span class="fl-num">03</span>
+          <div><h4>三维动画里做东方光影：从参考到落地的完整流程</h4><p>灯光指导分享 40 分钟实操演示，附带工程参数说明。</p></div>
+        </div>
+        <div class="fl-item">
+          <span class="fl-num">04</span>
+          <div><h4>同人创作挑战：用一句台词重新定义玉藩团的结局</h4><p>社区投稿精选合集，含三位新人创作者首次公开作品。</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 视频专区 ===== -->
+<section id="videos">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <span class="eyebrow">Videos 视频专区</span>
+        <h2>3D玉藩团之3极乐鉴定 高清视频索引</h2>
+      </div>
+      <p>以图文列表方式呈现重点条目，其余采用文字摘要，便于快速浏览与筛选。</p>
+    </div>
+    <div class="vlist">
+
+      <article class="vcard">
+        <img alt="《3D玉藩团之3极乐鉴定》第一集开场玉殿全景视频封面" src="data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 480 270'%3E%3Cdefs%3E%3ClinearGradient id='g1' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%23241a33'/%3E%3Cstop offset='1' stop-color='%230f1620'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='480' height='270' fill='url(%23g1)'/%3E%3Cg stroke='%23f5c76e' stroke-opacity='.55' fill='none'%3E%3Cpath d='M40 210 L120 90 L200 210Z'/%3E%3Cpath d='M130 210 L200 110 L270 210Z'/%3E%3Cpath d='M210 210 L280 120 L350 210Z'/%3E%3C/g%3E%3Cg fill='%23ff4d6d' opacity='.8'%3E%3Crect x='300' y='150' width='120' height='60' rx='4'/%3E%3C/g%3E%3Ccircle cx='390' cy='86' r='26' fill='%235fd6b4' opacity='.7'/%3E%3Ctext x='28' y='44' fill='%23ffffff' font-family='sans-serif' font-size='16' font-weight='bold'%3E第一集 · 玉殿开场%3C/text%3E%3C/svg%3E">
+        <div>
+          <h3>第一集：玉殿开场与三藩初遇</h3>
+          <p>从一场夜间玉殿的仪式切入，介绍玉藩团的立团规则与三位主角的立场差异。开场的三维长镜头是全季最具代表性的镜头之一。</p>
+          <div class="tag-row"><span class="tag">原创剧情</span><span class="tag gold">1080P</span><span class="tag jade">官方正版</span></div>
+          <div class="meta-row"><span>策驰影院官方</span><span class="dot"></span><span>58.1 万播放</span><span class="dot"></span><span>收藏 2.3 万</span></div>
+        </div>
+        <div class="v-actions">
+          <button class="icon-btn" data-like>♡ 点赞 <b data-count="2410">2410</b></button>
+          <button class="icon-btn" data-fav>♡ 收藏</button>
+          <button class="icon-btn" data-modal="shareModal">分享</button>
+        </div>
+      </article>
+
+      <article class="vcard">
+        <img alt="《3D玉藩团之3极乐鉴定》极乐鉴定机制说明图视频封面" src="data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 480 270'%3E%3Crect width='480' height='270' fill='%23151c26'/%3E%3Cg stroke='%235fd6b4' fill='none' stroke-width='1.5' opacity='.85'%3E%3Ccircle cx='120' cy='135' r='56'/%3E%3Ccircle cx='240' cy='135' r='56'/%3E%3Ccircle cx='360' cy='135' r='56'/%3E%3Cpath d='M176 135 L184 135 M296 135 L304 135'/%3E%3C/g%3E%3Cg fill='%23f5c76e'%3E%3Ccircle cx='120' cy='135' r='8'/%3E%3Ccircle cx='240' cy='135' r='8'/%3E%3Ccircle cx='360' cy='135' r='8'/%3E%3C/g%3E%3Cg fill='%23ffffff' opacity='.75' font-family='sans-serif' font-size='12'%3E%3Ctext x='100' y='212'%3E证据链%3C/text%3E%3Ctext x='222' y='212'%3E动机%3C/text%3E%3Ctext x='344' y='212'%3E裁断%3C/text%3E%3C/g%3E%3Ctext x='24' y='38' fill='%23ffffff' font-family='sans-serif' font-size='15' font-weight='bold'%3E鉴定机制说明%3C/text%3E%3C/svg%3E">
+        <div>
+          <h3>机制说明：极乐鉴定到底在鉴定什么</h3>
+          <p>用图解与三维动画演示三层鉴定逻辑，帮助新观众在十分钟内理解整部作品的规则设定。</p>
+          <div class="tag-row"><span class="tag jade">设定科普</span><span class="tag">新观众友好</span></div>
+          <div class="meta-row"><span>策驰研究院</span><span class="dot"></span><span>41.2 万播放</span><span class="dot"></span><span>收藏 1.9 万</span></div>
+        </div>
+        <div class="v-actions">
+          <button class="icon-btn" data-like>♡ 点赞 <b data-count="1780">1780</b></button>
+          <button class="icon-btn" data-fav>♡ 收藏</button>
+          <button class="icon-btn" data-modal="shareModal">分享</button>
+        </div>
+      </article>
+
+      <article class="vcard">
+        <img alt="《3D玉藩团之3极乐鉴定》建模幕后纪录片封面：工作台与角色网格" src="data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 480 270'%3E%3Crect width='480' height='270' fill='%231d1a26'/%3E%3Cg stroke='%23ff9db1' stroke-opacity='.6' fill='none' stroke-width='1'%3E%3Cpath d='M0 60 H480 M0 120 H480 M0 180 H480 M0 240 H480'/%3E%3Cpath d='M80 0 V270 M160 0 V270 M240 0 V270 M320 0 V270 M400 0 V270'/%3E%3C/g%3E%3Cg%3E%3Cpath d='M300 60 L360 130 L330 220 L270 200 L240 120Z' fill='%23ff4d6d' opacity='.32' stroke='%23ff4d6d' stroke-width='2'/%3E%3Cpath d='M300 60 L360 130 L330 220' fill='none' stroke='%23f5c76e' stroke-width='2'/%3E%3C/g%3E%3Ctext x='26' y='40' fill='%23ffffff' font-family='sans-serif' font-size='15' font-weight='bold'%3E建模幕后 · 网格到成片%3C/text%3E%3C/svg%3E">
+        <div>
+          <h3>幕后纪录片：一帧玉光要经过多少次修改</h3>
+          <p>建模、绑定、材质、灯光四组同事同框讲述，展示第 4 季玉魄篇主视觉从草稿到最终渲染的完整版本迭代。</p>
+          <div class="tag-row"><span class="tag">创作幕后</span><span class="tag gold">纪录片</span></div>
+          <div class="meta-row"><span>玉见工作室</span><span class="dot"></span><span>27.5 万播放</span><span class="dot"></span><span>收藏 1.2 万</span></div>
+        </div>
+        <div class="v-actions">
+          <button class="icon-btn" data-like>♡ 点赞 <b data-count="960">960</b></button>
+          <button class="icon-btn" data-fav>♡ 收藏</button>
+          <button class="icon-btn" data-modal="shareModal">分享</button>
+        </div>
+      </article>
+
+      <article class="vcard">
+        <img alt="《3D玉藩团之3极乐鉴定》创作者访谈节目封面：双人对谈与灯光" src="data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 480 270'%3E%3Crect width='480' height='270' fill='%23201828'/%3E%3Cg%3E%3Ccircle cx='150' cy='110' r='34' fill='%235fd6b4' opacity='.85'/%3E%3Crect x='112' y='148' width='76' height='86' rx='26' fill='%235fd6b4' opacity='.5'/%3E%3Ccircle cx='330' cy='110' r='34' fill='%23f5c76e' opacity='.85'/%3E%3Crect x='292' y='148' width='76' height='86' rx='26' fill='%23f5c76e' opacity='.5'/%3E%3C/g%3E%3Cpath d='M228 90 L252 104 L252 122 L228 136 L204 122 L204 104Z' fill='%23ff4d6d'/%3E%3Ctext x='24' y='40' fill='%23ffffff' font-family='sans-serif' font-size='15' font-weight='bold'%3E创作者访谈 · 对谈实录%3C/text%3E%3C/svg%3E">
+        <div>
+          <h3>访谈：如何把国风审美做进三维动画</h3>
+          <p>两位主创围绕「玉色」「留白」「留痕」三个关键词，聊了聊项目中反复推翻的设计决策。</p>
+          <div class="tag-row"><span class="tag jade">人物访谈</span><span class="tag">艺术美学</span></div>
+          <div class="meta-row"><span>社区编辑组</span><span class="dot"></span><span>19.8 万播放</span><span class="dot"></span><span>评论 1200+</span></div>
+        </div>
+        <div class="v-actions">
+          <button class="icon-btn" data-like>♡ 点赞 <b data-count="820">820</b></button>
+          <button class="icon-btn" data-fav>♡ 收藏</button>
+          <button class="icon-btn" data-modal="shareModal">分享</button>
+        </div>
+      </article>
+
+      <article class="vcard">
+        <img alt="《3D玉藩团之3极乐鉴定》同人创作教学视频封面：分镜草图" src="data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 480 270'%3E%3Crect width='480' height='270' fill='%2313151f'/%3E%3Cg stroke='%23f5c76e' fill='none' stroke-width='2' opacity='.9'%3E%3Crect x='40' y='50' width='120' height='80' rx='4'/%3E%3Crect x='180' y='50' width='120' height='80' rx='4'/%3E%3Crect x='320' y='50' width='120' height='80' rx='4'/%3E%3Crect x='40' y='150' width='120' height='80' rx='4'/%3E%3Crect x='180' y='150' width='120' height='80' rx='4'/%3E%3C/g%3E%3Cg fill='%23ff4d6d' opacity='.7'%3E%3Cpath d='M60 100 L100 76 L100 124Z'/%3E%3C/g%3E%3Ccircle cx='380' cy='190' r='24' fill='%235fd6b4' opacity='.7'/%3E%3Ctext x='24' y='36' fill='%23ffffff' font-family='sans-serif' font-size='15' font-weight='bold'%3E同人分镜教学%3C/text%3E%3C/svg%3E">
+        <div>
+          <h3>教程：六格分镜讲完一场鉴定戏</h3>
+          <p>面向社区创作者的实操课程，提供可下载的分镜模板与关键词提示，适合第一次尝试二创的观众。</p>
+          <div class="tag-row"><span class="tag">教程干货</span><span class="tag gold">可下载模板</span></div>
+          <div class="meta-row"><span>社区创作学院</span><span class="dot"></span><span>15.3 万播放</span><span class="dot"></span><span>下载 6400</span></div>
+        </div>
+        <div class="v-actions">
+          <button class="icon-btn" data-like>♡ 点赞 <b data-count="640">640</b></button>
+          <button class="icon-btn" data-fav>♡ 收藏</button>
+          <button class="icon-btn" data-modal="shareModal">分享</button>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===== 关键词解析 ===== -->
+<section id="explain" class="explain">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <span class="eyebrow">Deep Dive 品牌解析</span>
+        <h2>读懂 3D玉藩团之3极乐鉴定：从名字到内容生态</h2>
+      </div>
+      <p>我们把这部原创作品拆成可理解、可学习的四个层面，帮助新观众与创作者建立共同语言。</p>
+    </div>
+    <div class="explain-grid">
+      <div>
+        <p>很多观众第一次看到《3D玉藩团之3极乐鉴定》这个名字时，会以为它只是一部普通的古风三维短剧。实际上，它是策驰影院官方网站持续运营多年的核心原创品牌，也是我们把「三维动画 + 国风审美 + 互动社区」组合起来的一次长期实验。围绕这个关键词，我们构建了从内容生产、技术标准到观众参与的一整套生态。</p>
+
+        <h3>一、名字里的三层信息：3D、玉藩团、极乐鉴定</h3>
+        <p>先说「3D」。它并不只是指代三维软件渲染，更代表我们建立的一套可复用的资产标准。角色模型、场景资产、材质库都以统一规范管理，一个新镜头可以在不同季度之间复用、迭代，这也是我们能够持续稳定产出高清正版内容的底层原因。</p>
+        <p>再说「玉藩团」。藩团是作品中的组织单位，玉是对身份、品格与秩序的隐喻。团队在设定阶段为十二种玉色分别写了纹样规则，每一种纹样都对应成员在鉴定中的职责。这套规则并不出现在台词里，却决定了每个镜头里人物站位、服饰层次和光线方向。观众二刷时往往会发现，很多看似装饰的细节其实是叙事线索。</p>
+        <p>最后是「极乐鉴定」。它是作品的核心机制：在一个被称作极乐厅的空间中，角色需要以证据、动机与裁断三个环节完成一次判断。我们刻意没有把它写成简单的对错胜负，而是让每一次鉴定都留下一点无法完全澄清的余地，这也是社区讨论最活跃的部分。</p>
+
+        <h3>二、为什么叫策驰影院：一个内容平台的自述</h3>
+        <p>策驰影院并不是一个只播放自家作品的封闭平台。我们一方面承担品牌原创内容的制作与官方发布，另一方面开放投稿入口，让社区创作者围绕关键词做二创、做解析、做教学。平台的角色更像组织者：提供标准、提供工具、提供展示位，让好内容被看见。</p>
+        <p>在技术上，我们为创作者准备了分镜模板、材质参考包和剪辑思路清单；在运营上，我们坚持高清、正版、精品内容三条底线，所有官方发布内容都经过多轮审核。用户至上是我们的基本原则，任何一条被采纳的反馈都会在更新日志中标注来源。</p>
+
+        <h3>三、内容生态如何运转：从一次观看到一次创作</h3>
+        <p>我们把观众路径拆成四步：看到、看懂、动手、分享。第一步靠首屏大图与焦点推荐完成；第二步靠机制说明与剧情解析；第三步靠教程、模板和创作挑战；第四步靠评论区、分享工具与榜单展示形成正反馈。每一步都有对应模块，这也是官网不同于普通视频列表页的地方。</p>
+        <p>以本期玉魄篇为例，上线首周官方发布三条解析内容，社区同步产出四十余条二创短片，其中十二条进入首页推荐池。一个观众很可能因为某条同人作品回到正片，再因为正片而去研究设定，最后自己也加入创作。这种循环让关键词的热度不是一次性的，而是持续运营、逐步累积的。</p>
+
+        <h3>四、品牌的方法论：匠心、真实与长期主义</h3>
+        <p>我们内部有三条不太写在宣传语上的原则。第一，宁可慢一点，也要把关键镜头打磨到位，这是匠心；第二，不回避创作中的困难与改动，把真实的幕后放出来，这是真实；第三，允许不同风格的同人存在，只要尊重原创与正版，这是包容与多元。</p>
+        <p>正是这些原则，让《3D玉藩团之3极乐鉴定》在垂直领域积累了相对稳定的口碑。我们不追求短期的爆发式热度，更看重能否陪伴一批创作者成长。很多今天在社区里活跃的作者，最早都只是评论区里提了一个问题。</p>
+        <p>未来一年，我们会继续围绕这个品牌做三件事：提升高清画质与音效标准、完善创作者激励、扩大线下放映与交流活动。我们希望「3D玉藩团之3极乐鉴定」不只是一个作品名，而是一个能被反复进入的内容世界。</p>
+      </div>
+      <aside>
+        <div class="side-card">
+          <h4>关键词速览</h4>
+          <ul>
+            <li>定位：国风三维动画原创系列</li>
+            <li>运营方：策驰影院官方网站</li>
+            <li>核心机制：证据 / 动机 / 裁断</li>
+            <li>更新频率：双周更新 + 季度特辑</li>
+            <li>观看标准：高清正版，多端同步</li>
+          </ul>
+        </div>
+        <div class="side-card">
+          <h4>版本差异对照</h4>
+          <table class="compare">
+            <thead><tr><th>维度</th><th>普通版</th><th>官网高清版</th></tr></thead>
+            <tbody>
+              <tr><td>分辨率</td><td>720P</td><td>1080P / 4K</td></tr>
+              <tr><td>音轨</td><td>立体声</td><td>环绕音效</td></tr>
+              <tr><td>幕后内容</td><td>部分</td><td>完整附赠</td></tr>
+              <tr><td>社区互动</td><td>有限</td><td>全功能</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="side-card">
+          <h4>适合谁看</h4>
+          <ul>
+            <li>喜欢国风三维动画的观众</li>
+            <li>想做二创但缺少方法的新人</li>
+            <li>关注内容生态的品牌与企业</li>
+          </ul>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 专题企划 ===== -->
+<section id="topics" class="section-alt">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <span class="eyebrow">Series 专题企划</span>
+        <h2>围绕 3D玉藩团之3极乐鉴定 的三组企划</h2>
+      </div>
+      <p>官方企划与社区共创并行，每一组都标注更新状态与内容条目。</p>
+    </div>
+    <div class="topic-grid">
+      <article class="topic">
+        <img alt="专题企划「玉魄篇全解析」封面：玉色分层结构图" src="data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 480 300'%3E%3Crect width='480' height='300' fill='%23221b2c'/%3E%3Cg%3E%3Cpath d='M240 40 L340 130 L240 220 L140 130Z' fill='none' stroke='%235fd6b4' stroke-width='2' opacity='.9'/%3E%3Cpath d='M240 70 L310 130 L240 190 L170 130Z' fill='%235fd6b4' opacity='.16'/%3E%3Cpath d='M240 100 L280 130 L240 160 L200 130Z' fill='%23f5c76e' opacity='.5'/%3E%3C/g%3E%3Cg stroke='%23ff4d6d' stroke-width='1.5' opacity='.55' fill='none'%3E%3Ccircle cx='240' cy='130' r='96'/%3E%3Ccircle cx='240' cy='130' r='124'/%3E%3C/g%3E%3Ctext x='26' y='38' fill='%23ffffff' font-family='sans-serif' font-size='14' font-weight='bold'%3E玉魄篇 · 全解析%3C/text%3E%3C/svg%3E">
+        <div class="topic-body">
+          <span class="status">持续更新中</span>
+          <h3>玉魄篇全解析</h3>
+          <p>逐集拆解剧情线与设定细节，适合想系统理解作品的观众。</p>
+          <ul class="topic-items">
+            <li>第 1 集：开场仪式的六个伏笔</li>
+            <li>第 2 集：裁断厅的空间叙事</li>
+            <li>第 3 集：证据链与角色立场</li>
+          </ul>
+          <button class="icon-btn" data-modal="shareModal">查看专题</button>
+        </div>
+      </article>
+
+      <article class="topic">
+        <img alt="专题企划「三维幕后手记」封面：灯光与渲染面板" src="data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 480 300'%3E%3Crect width='480' height='300' fill='%23161c22'/%3E%3Cg stroke='%23ff9db1' stroke-width='1' opacity='.4'%3E%3Cpath d='M0 80 H480 M0 160 H480 M0 240 H480 M80 0 V300 M160 0 V300 M240 0 V300 M320 0 V300 M400 0 V300'/%3E%3C/g%3E%3Cg%3E%3Ccircle cx='240' cy='150' r='58' fill='%23ff4d6d' opacity='.22'/%3E%3Ccircle cx='240' cy='150' r='58' fill='none' stroke='%23ff4d6d' stroke-width='2'/%3E%3Cpath d='M240 70 L240 230 M160 150 L320 150' stroke='%23f5c76e' stroke-width='1.5' opacity='.8'/%3E%3C/g%3E%3Ctext x='26' y='38' fill='%23ffffff' font-family='sans-serif' font-size='14' font-weight='bold'%3E幕后手记 · 制作流程%3C/text%3E%3C/svg%3E">
+        <div class="topic-body">
+          <span class="status">已完结 · 12 篇</span>
+          <h3>三维幕后手记</h3>
+          <p>从建模到灯光，把专业流程讲成人能听懂的手记。</p>
+          <ul class="topic-items">
+            <li>材质篇：玉光的三种做法与取舍</li>
+            <li>灯光篇：如何用一束光交代身份</li>
+            <li>剪辑篇：让长镜头不显拖沓的节奏</li>
+          </ul>
+          <button class="icon-btn" data-modal="shareModal">查看专题</button>
+        </div>
+      </article>
+
+      <article class="topic">
+        <img alt="专题企划「同人创作挑战」封面：彩色拼贴与画笔" src="data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 480 300'%3E%3Crect width='480' height='300' fill='%23261a26'/%3E%3Cg%3E%3Crect x='40' y='60' width='150' height='110' rx='6' fill='%235fd6b4' opacity='.28' stroke='%235fd6b4'/%3E%3Crect x='170' y='110' width='150' height='110' rx='6' fill='%23ff4d6d' opacity='.26' stroke='%23ff4d6d'/%3E%3Crect x='290' y='60' width='150' height='110' rx='6' fill='%23f5c76e' opacity='.26' stroke='%23f5c76e'/%3E%3C/g%3E%3Cpath d='M110 240 L200 190 L250 250' fill='none' stroke='%23ffffff' stroke-opacity='.5' stroke-width='2'/%3E%3Ctext x='26' y='38' fill='%23ffffff' font-family='sans-serif' font-size='14' font-weight='bold'%3E同人创作挑战赛%3C/text%3E%3C/svg%3E">
+        <div class="topic-body">
+          <span class="status">报名中 · 截止 12/20</span>
+          <h3>同人创作挑战赛</h3>
+          <p>面向全社区开放，鼓励多元表达与新颖视角的二创作品。</p>
+          <ul class="topic-items">
+            <li>赛道一：一分钟内讲完一次鉴定</li>
+            <li>赛道二：为配角补一段完整前史</li>
+            <li>赛道三：用定格或手绘重制名场面</li>
+          </ul>
+          <button class="btn btn-red" data-modal="submitModal" style="align-self:flex-start;margin-top:4px">立即报名</button>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 作者区 ===== -->
+<section id="authors">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <span class="eyebrow">Creators 创作者矩阵</span>
+        <h2>3D玉藩团之3极乐鉴定 社区创作者名录</h2>
+      </div>
+      <p>他们用不同方式延续这个品牌的内容生命力，点击可查看完整档案。</p>
+    </div>
+    <div class="author-grid">
+
+      <article class="author">
+        <div class="avatar" style="background:linear-gradient(135deg,#ff4d6d,#f5c76e)">玉</div>
+        <div>
+          <h3>玉见工作室 <span class="role-tag">官方主创</span></h3>
+          <div class="field">三维动画 / 剧情解析</div>
+          <p>策驰影院官方制作团队，负责《3D玉藩团之3极乐鉴定》正片与幕后内容。擅长把复杂的设定讲清楚，也愿意公开每一次修改的过程。代表作包括玉魄篇全解析与三维幕后手记两个专栏。</p>
+          <div class="nums"><span><b>186</b> 作品</span><span><b>42.6万</b> 粉丝</span></div>
+          <button class="abtn" data-author="玉见工作室">查看作者档案</button>
+        </div>
+      </article>
+
+      <article class="author">
+        <div class="avatar" style="background:linear-gradient(135deg,#5fd6b4,#2b7f74)">砚</div>
+        <div>
+          <h3>青砚笔记</h3>
+          <div class="field">国风美学 / 文化科普</div>
+          <p>专注东方审美与器物考据的创作者，在社区连载「玉色十二讲」。她的解析常从纹样与礼仪切入，帮观众补足作品背后的文化背景，是很多新观众入门时的第一站。</p>
+          <div class="nums"><span><b>94</b> 作品</span><span><b>18.3万</b> 粉丝</span></div>
+          <button class="abtn" data-author="青砚笔记">查看作者档案</button>
+        </div>
+      </article>
+
+      <article class="author">
+        <div class="avatar" style="background:linear-gradient(135deg,#f5c76e,#cf8f2c)">拾</div>
+        <div>
+          <h3>拾帧计划</h3>
+          <div class="field">幕后拆解 / 技术教程</div>
+          <p>由三位三维从业者组成的创作小组，擅长把专业流程拆成可跟做的步骤。他们的教程附工程参数与模板下载，被社区称为「最有耐心的技术作者」。</p>
+          <div class="nums"><span><b>61</b> 作品</span><span><b>12.9万</b> 粉丝</span></div>
+          <button class="abtn" data-author="拾帧计划">查看作者档案</button>
+        </div>
+      </article>
+
+      <article class="author">
+        <div class="avatar" style="background:linear-gradient(135deg,#8f7bff,#4a3bb5)">二</div>
+        <div>
+          <h3>二刷观察员</h3>
+          <div class="field">剧情推理 / 细节挖掘</div>
+          <p>以逐帧复盘著称的观众型创作者，擅长从站位、道具和光影里找出被忽略的线索。他的推理贴常引发长讨论，也多次被官方在更新日志中引用。</p>
+          <div class="nums"><span><b>128</b> 作品</span><span><b>24.1万</b> 粉丝</span></div>
+          <button class="abtn" data-author="二刷观察员">查看作者档案</button>
+        </div>
+      </article>
+
+      <article class="author">
+        <div class="avatar" style="background:linear-gradient(135deg,#ff8fa3,#b3264d)">糖</div>
+        <div>
+          <h3>糖霜分镜</h3>
+          <div class="field">同人创作 / 手绘分镜</div>
+          <p>从评论区观众成长为社区二创作者的代表，作品以手绘分镜和定格短片为主。她坚持在每条作品下写创作说明，鼓励新人第一次动笔。</p>
+          <div class="nums"><span><b>73</b> 作品</span><span><b>9.8万</b> 粉丝</span></div>
+          <button class="abtn" data-author="糖霜分镜">查看作者档案</button>
+        </div>
+      </article>
+
+      <article class="author">
+        <div class="avatar" style="background:linear-gradient(135deg,#5fd6b4,#8f7bff)">声</div>
+        <div>
+          <h3>声场记录</h3>
+          <div class="field">配乐 / 音效设计</div>
+          <p>负责同人短片配乐的声音创作者，专注国风器乐与空间音效的结合。他制作的免费音效包已被社区三百余条作品使用，是幕后却关键的一环。</p>
+          <div class="nums"><span><b>52</b> 作品</span><span><b>7.4万</b> 粉丝</span></div>
+          <button class="abtn" data-author="声场记录">查看作者档案</button>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===== 用户口碑 ===== -->
+<section id="voices" class="section-alt">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <span class="eyebrow">Voices 用户口碑</span>
+        <h2>真实评价：他们如何看待 3D玉藩团之3极乐鉴定</h2>
+      </div>
+      <p>来自社区观众的引用摘录，语气与关注点各不相同。</p>
+    </div>
+    <div class="quote-grid">
+      <article class="quote">
+        <p>我是被同人作品吸引过来的，结果正片质量比预期高很多。三维镜头的质感在同类里算是很稳的，尤其是光。补完设定之后再看第二遍，完全是另一种体验。</p>
+        <div class="quote-foot"><span class="q-avatar" style="background:#ff4d6d">林</span><div><b>林间有玉</b><span>普通观众 · 入坑 2 个月</span></div><span class="stars">★★★★★</span></div>
+      </article>
+      <article class="quote">
+        <p>作为做三维的，我更在意流程是否规范。幕后手记把我平时讲不清的东西讲清楚了，参数也给得很实在。唯一希望是更新再快一点。</p>
+        <div class="quote-foot"><span class="q-avatar" style="background:#5fd6b4">陈</span><div><b>陈工不加班</b><span>行业从业者</span></div><span class="stars">★★★★☆</span></div>
+      </article>
+      <article class="quote">
+        <p>评论区的氛围是我留下的主要原因。提的问题真的会有人答，官方也会回。这在现在的平台里不太常见。</p>
+        <div class="quote-foot"><span class="q-avatar" style="background:#f5c76e">小</span><div><b>小满不忙</b><span>社区活跃用户</span></div><span class="stars">★★★★★</span></div>
+      </article>
+      <article class="quote">
+        <p>投稿入口的引导做得不错，模板下载直接能用，我第一次做二创没有被卡在格式上。评审反馈也挺具体，不是一句「继续加油」。</p>
+        <div class="quote-foot"><span class="q-avatar" style="background:#8f7bff">拾</span><div><b>拾光非晚</b><span>新人创作者</span></div><span class="stars">★★★★★</span></div>
+      </article>
+      <article class="quote">
+        <p>也有可以改进的地方，比如部分老片的清晰度还没统一到高清标准。不过官网的更新日志有写进度，看得见在推进。</p>
+        <div class="quote-foot"><span class="q-avatar" style="background:#ff8fa3">周</span><div><b>周末看两集</b><span>长期观众</span></div><span class="stars">★★★★☆</span></div>
+      </article>
+      <article class="quote">
+        <p>把一部动画做成一个可进入的内容世界，是需要耐心的。我比较认可他们不急着追热点，慢慢把设定补齐的做法。</p>
+        <div class="quote-foot"><span class="q-avatar" style="background:#5fd6b4">阿</span><div><b>阿岚</b><span>文化内容观察者</span></div><span class="stars">★★★★★</span></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 榜单与图文索引 ===== -->
+<section id="ranking">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <span class="eyebrow">Ranking 榜单与索引</span>
+        <h2>3D玉藩团之3极乐鉴定 热度榜与内容索引</h2>
+      </div>
+      <p>榜单每周一更新，索引条目同步官网高清资源库。</p>
+    </div>
+    <div class="rank-wrap">
+      <div>
+        <div class="rank-card" style="margin-bottom:20px">
+          <header><h3>社区热度榜</h3><span>2026 年 12 月第 1 周</span></header>
+          <ul class="rank-list">
+            <li><span class="rk">1</span><span class="t">玉魄篇第三集剧情全解</span><span class="n">32.8万</span></li>
+            <li><span class="rk">2</span><span class="t">极乐鉴定机制说明</span><span class="n">41.2万</span></li>
+            <li><span class="rk">3</span><span class="t">一帧玉光要改多少次</span><span class="n">27.5万</span></li>
+            <li><span class="rk">4</span><span class="t">六格分镜讲完一场戏</span><span class="n">15.3万</span></li>
+            <li><span class="rk">5</span><span class="t">玉色十二讲：青与碧</span><span class="n">12.6万</span></li>
+            <li><span class="rk">6</span><span class="t">同人定格短片合集</span><span class="n">9.4万</span></li>
+          </ul>
+        </div>
+        <div class="rank-card">
+          <header><h3>新人榜</h3><span>本月新晋创作者</span></header>
+          <ul class="rank-list">
+            <li><span class="rk">1</span><span class="t">糖霜分镜</span><span class="n">+6 条</span></li>
+            <li><span class="rk">2</span><span class="t">声场记录</span><span class="n">+4 条</span></li>
+            <li><span class="rk">3</span><span class="t">拾光非晚</span><span class="n">+3 条</span></li>
+            <li><span class="rk">4</span><span class="t">江南画帧</span><span class="n">+2 条</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="index-list">
+        <article class="idx">
+          <img alt="图文索引缩略：玉色纹样与等级对照表" src="data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 200'%3E%3Crect width='320' height='200' fill='%23231c2e'/%3E%3Cg fill='%235fd6b4' opacity='.7'%3E%3Crect x='30' y='36' width='40' height='40' rx='4'/%3E%3Crect x='86' y='36' width='40' height='40' rx='4' opacity='.55'/%3E%3Crect x='142' y='36' width='40' height='40' rx='4' opacity='.4'/%3E%3C/g%3E%3Cg fill='%23f5c76e' opacity='.6'%3E%3Crect x='30' y='96' width='40' height='40' rx='4'/%3E%3Crect x='86' y='96' width='40' height='40' rx='4' opacity='.5'/%3E%3C/g%3E%3Cg stroke='%23ff4d6d' fill='none' stroke-width='2'%3E%3Crect x='200' y='60' width='90' height='90' rx='8'/%3E%3C/g%3E%3C/svg%3E">
+          <div><h4>玉色纹样与身份等级对照</h4><p>一张图看清十二种纹样的使用规矩，附高清下载。</p></div>
+        </article>
+        <article class="idx">
+          <img alt="图文索引缩略：裁断厅三维空间结构剖面" src="data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 200'%3E%3Crect width='320' height='200' fill='%23151d24'/%3E%3Cg stroke='%23ff9db1' fill='none' stroke-width='1.5' opacity='.85'%3E%3Cpath d='M40 160 L160 40 L280 160Z'/%3E%3Cpath d='M80 160 L160 80 L240 160Z'/%3E%3Cpath d='M160 40 L160 160' stroke-opacity='.5'/%3E%3C/g%3E%3Ccircle cx='160' cy='120' r='14' fill='%23f5c76e' opacity='.8'/%3E%3C/svg%3E">
+          <div><h4>裁断厅的空间叙事</h4><p>为什么主角总是站在偏左的位置，结构与权力关系有关。</p></div>
+        </article>
+        <article class="idx">
+          <img alt="图文索引缩略：幕后版本迭代时间轴" src="data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 200'%3E%3Crect width='320' height='200' fill='%23201828'/%3E%3Cpath d='M30 130 H290' stroke='%23ffffff' stroke-opacity='.3' stroke-width='2'/%3E%3Cg fill='%23ff4d6d'%3E%3Ccircle cx='70' cy='130' r='7'/%3E%3Ccircle cx='150' cy='130' r='7'/%3E%3Ccircle cx='230' cy='130' r='7'/%3E%3C/g%3E%3Cg fill='%23f5c76e' opacity='.85'%3E%3Crect x='50' y='60' width='14' height='50'/%3E%3Crect x='130' y='40' width='14' height='70'/%3E%3Crect x='210' y='72' width='14' height='38'/%3E%3C/g%3E%3C/svg%3E">
+          <div><h4>主视觉的 17 次版本迭代</h4><p>从草图到终版，记录每一个被推翻的方案与理由。</p></div>
+        </article>
+        <article class="idx">
+          <img alt="图文索引缩略：同人创作工具包截图" src="data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 200'%3E%3Crect width='320' height='200' fill='%231a1522'/%3E%3Cg stroke='%235fd6b4' fill='none' stroke-width='1.5' opacity='.7'%3E%3Crect x='30' y='34' width='110' height='60' rx='5'/%3E%3Crect x='160' y='34' width='130' height='60' rx='5'/%3E%3Crect x='30' y='110' width='260' height='60' rx='5'/%3E%3C/g%3E%3Cg fill='%23ff4d6d' opacity='.8'%3E%3Ccircle cx='80' cy='64' r='12'/%3E%3C/g%3E%3C/svg%3E">
+          <div><h4>创作者工具包使用指南</h4><p>模板、音效、字体清单一次配齐，下载后即可上手。</p></div>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 企业动态 + 合作 ===== -->
+<section id="news" class="section-alt">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <span class="eyebrow">News 企业动态</span>
+        <h2>策驰影院官方发布与品牌动向</h2>
+      </div>
+      <p>每一条都对应可查证的内容更新，不做空泛宣传。</p>
+    </div>
+    <div class="news-grid">
+      <article class="news">
+        <div class="date">2026.11.28</div>
+        <h3>玉魄篇第四季上线，官网高清画质全面升级</h3>
+        <p>全部正片支持 4K 播放，新增环绕音轨与章节跳转，老片清晰度修复同步推进。</p>
+      </article>
+      <article class="news">
+        <div class="date">2026.11.20</div>
+        <h3>创作挑战赛开启报名，新增定格与手绘赛道</h3>
+        <p>面向全社区开放投稿，截止 12 月 20 日，优秀作品将进入首页推荐池。</p>
+      </article>
+      <article class="news">
+        <div class="date">2026.11.12</div>
+        <h3>品牌年度影像白皮书发布，公开制作标准</h3>
+        <p>首次披露资产规范与审核流程，供行业与企业参考，附完整下载入口。</p>
+      </article>
+    </div>
+    <div class="partner-row">
+      <div class="partner"><b>青砚书房</b>文化内容合作</div>
+      <div class="partner"><b>拾帧影像</b>技术支持伙伴</div>
+      <div class="partner"><b>声场计划</b>音效资源合作</div>
+      <div class="partner"><b>江南画帧</b>社区共创伙伴</div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FAQ ===== -->
+<section id="faq">
+  <div class="wrap faq-wrap">
+    <div class="faq-side">
+      <span class="eyebrow">FAQ 帮助中心</span>
+      <h2>关于 3D玉藩团之3极乐鉴定 的常见问题</h2>
+      <p>如果你还有别的疑问，可以在投稿弹窗中留言，社区编辑会在两个工作日内回复。</p>
+      <button class="btn btn-red" data-modal="submitModal">提交问题</button>
+    </div>
+    <div>
+      <details open>
+        <summary>《3D玉藩团之3极乐鉴定》在哪里可以看高清正版？</summary>
+        <div class="ans">官方网站与官方应用提供高清正版内容，支持多端同步观看进度。非官方渠道可能缺少幕后内容，也不保证画质与音轨完整。</div>
+      </details>
+      <details>
+        <summary>我是新观众，应该从哪一集开始？</summary>
+        <div class="ans">建议先看「机制说明」这条十分钟的设定科普，再回到第一集正片。这样理解门槛更低，也能更快注意到画面里的细节。</div>
+      </details>
+      <details>
+        <summary>投稿有哪些格式要求？</summary>
+        <div class="ans">视频建议 1080P 以上、横版 16:9，时长 30 秒到 15 分钟；图文类需附封面与三条以上内容说明。符合原创与正版要求即可参与。</div>
+      </details>
+      <details>
+        <summary>同人创作需要注意什么？</summary>
+        <div class="ans">请尊重原创设定与版权边界，不商用、不篡改核心人物关系。鼓励多元表达与新颖视角，只要注明二次创作来源即可。</div>
+      </details>
+      <details>
+        <summary>评审多久反馈一次？</summary>
+        <div class="ans">常规投稿在五个工作日内给出结果，挑战赛期间会适当延长。反馈会注明具体问题与改进方向，而不是简单通过或拒绝。</div>
+      </details>
+      <details>
+        <summary>画面和音效标准会继续提升吗？</summary>
+        <div class="ans">会。下一阶段重点是老片清晰度统一与空间音效补全，进度会记录在更新日志中，可持续关注企业动态板块。</div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 投稿 CTA ===== -->
+<section style="padding:0 0 76px">
+  <div class="cta">
+    <div>
+      <span class="eyebrow">Join 投稿与合作</span>
+      <h2>把你的作品放进 3D玉藩团之3极乐鉴定 的内容生态</h2>
+      <p>无论你是三维从业者、国风爱好者还是第一次尝试二创的观众，这里都有适合你的入口。上传、报名、参与投票，让创意被真正看见。</p>
+    </div>
+    <div class="cta-actions">
+      <button class="btn btn-red" data-modal="submitModal">投稿 / 报名</button>
+      <button class="btn btn-ghost" data-modal="shareModal">分享官网</button>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <div class="logo">
+          <span class="logo-mark">玉</span>
+          <span>策驰影院<small>YUCHI STUDIO</small></span>
+        </div>
+        <p>策驰影院官方网站，专注《3D玉藩团之3极乐鉴定》原创三维动画与创作者社区。坚持高清、正版、精品内容，持续运营，值得信赖。</p>
+      </div>
+      <div>
+        <h4>内容入口</h4>
+        <ul>
+          <li><a href="#focus">焦点推荐</a></li>
+          <li><a href="#videos">视频专区</a></li>
+          <li><a href="#topics">专题企划</a></li>
+          <li><a href="#ranking">榜单索引</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>品牌与社区</h4>
+        <ul>
+          <li><a href="#explain">品牌解析</a></li>
+          <li><a href="#authors">创作者矩阵</a></li>
+          <li><a href="#voices">用户口碑</a></li>
+          <li><a href="#news">企业动态</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>帮助与合作</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#faq">投稿说明</a></li>
+          <li><a href="#news">合作品牌</a></li>
+          <li><a href="#faq">联系编辑</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 策驰影院 官方网站 · 版权所有 · 持续运营中</span>
+      <div class="links">
+        <span>用户至上 · 匠心制作</span>
+        <span>备案号：虚构示例备 20260001 号</span>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<button class="top-btn" id="topBtn" aria-label="回到顶部">↑</button>
+
+<div class="modal" id="shareModal">
+  <div class="modal-box">
+    <button class="modal-close" data-close>×</button>
+    <h3>分享 3D玉藩团之3极乐鉴定</h3>
+    <p>把官网内容分享给同好，一起讨论玉魄篇的新线索。</p>
+    <div class="share-row">
+      <button data-share="复制链接">复制链接</button>
+      <button data-share="微信">微信</button>
+      <button data-share="微博">微博</button>
+      <button data-share="QQ">QQ</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal" id="commentModal">
+  <div class="modal-box">
+    <button class="modal-close" data-close>×</button>
+    <h3>发表评论</h3>
+    <p>友善讨论，不剧透关键结局，不攻击他人。</p>
+    <textarea id="commentText" rows="4" placeholder="说说你对玉魄篇第三集的看法…"></textarea>
+    <button class="btn btn-red" id="commentSend" style="width:100%">发送评论</button>
+  </div>
+</div>
+
+<div class="modal" id="submitModal">
+  <div class="modal-box">
+    <button class="modal-close" data-close>×</button>
+    <h3>投稿 / 报名</h3>
+    <p>填写昵称与联系邮箱，我们会在五个工作日内与你联系。</p>
+    <input type="text" id="submitName" placeholder="你的昵称">
+    <input type="email" id="submitMail" placeholder="联系邮箱">
+    <textarea id="submitNote" rows="3" placeholder="作品方向或想咨询的问题"></textarea>
+    <button class="btn btn-red" id="submitSend" style="width:100%">提交</button>
+  </div>
+</div>
+
+<div class="modal" id="authorModal">
+  <div class="modal-box">
+    <button class="modal-close" data-close>×</button>
+    <h3 id="authorTitle">作者档案</h3>
+    <p id="authorDesc">加载中…</p>
+    <button class="btn btn-ghost" data-close style="width:100%">关闭</button>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script>
+(function(){
+  var toastEl=document.getElementById('toast'),toastTimer=null;
+  function toast(msg){
+    toastEl.textContent=msg;toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toastEl.classList.remove('show')},2100);
+  }
+  function openModal(id){
+    var m=document.getElementById(id);
+    if(m){m.classList.add('open');}
+  }
+  function closeAll(){
+    document.querySelectorAll('.modal.open').forEach(function(m){m.classList.remove('open')});
+  }
+  document.addEventListener('click',function(e){
+    var t=e.target.closest('[data-modal]');
+    if(t){openModal(t.getAttribute('data-modal'));return;}
+    if(e.target.closest('[data-close]')){closeAll();return;}
+    if(e.target.classList.contains('modal')){closeAll();}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeAll()});
+
+  /* 点赞 */
+  document.addEventListener('click',function(e){
+    var like=e.target.closest('[data-like]');
+    if(like){
+      var b=like.querySelector('b');
+      var n=parseInt(b.getAttribute('data-count')||b.textContent,10)||0;
+      if(like.classList.contains('active')){
+        n=Math.max(0,n-1);like.classList.remove('active');
+        like.firstChild.nodeValue='♡ 点赞 ';
+      }else{
+        n=n+1;like.classList.add('active');
+        like.firstChild.nodeValue='♥ 点赞 ';
+      }
+      b.setAttribute('data-count',n);b.textContent=n;
+      toast(like.classList.contains('active')?'已点赞':'已取消点赞');
+      return;
+    }
+    /* 收藏 */
+    var fav=e.target.closest('[data-fav]');
+    if(fav){
+      fav.classList.toggle('active');
+      var on=fav.classList.contains('active');
+      fav.textContent=on?'♥ 已收藏':'♡ 收藏';
+      toast(on?'已加入收藏':'已取消收藏');
+      return;
+    }
+    /* 分享 */
+    var sh=e.target.closest('[data-share]');
+    if(sh){
+      var label=sh.getAttribute('data-share');
+      if(label==='复制链接'&&navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(window.location.href).then(function(){
+          toast('链接已复制');
+        }).catch(function(){toast('复制失败，请手动复制');});
+      }else{
+        toast('已打开'+label+'分享');
+      }
+      return;
+    }
+  });
+
+  /* 搜索 */
+  var input=document.getElementById('searchInput');
+  function doSearch(){
+    var v=(input.value||'').trim();
+    if(!v){toast('请输入作品名或创作者昵称');return;}
+    toast('正在为你筛选「'+v+'」相关内容');
+    var key=v.toLowerCase();
+    var list=document.querySelectorAll('#videos .vcard h3, #authors .author h3');
+    var hit=false;
+    list.forEach(function(el){
+      var match=el.textContent.toLowerCase().indexOf(key)>-1;
+      if(match)hit=true;
+    });
+    if(!hit){toast('暂未找到「'+v+'」，试试「玉魄」或「幕后」');}
+  }
+  document.getElementById('searchBtn').addEventListener('click',doSearch);
+  input.addEventListener('keydown',function(e){if(e.key==='Enter')doSearch()});
+
+  /* 移动菜单 */
+  var burger=document.getElementById('burger'),mobileMenu=document.getElementById('mobileMenu');
+  burger.addEventListener('click',function(){mobileMenu.classList.toggle('open')});
+  mobileMenu.addEventListener('click',function(e){if(e.target.tagName==='A')mobileMenu.classList.remove('open')});
+
+  /* 回到顶部 */
+  var topBtn=document.getElementById('topBtn');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>520)topBtn.classList.add('show');
+    else topBtn.classList.remove('show');
+  });
+  topBtn.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'})});
+
+  /* 作者弹窗 */
+  var authorInfo={
+    '玉见工作室':'策驰影院官方制作团队，负责正片与幕后内容，累计 186 件作品，粉丝 42.6 万。擅长剧情解析与流程公开。',
+    '青砚笔记':'专注国风美学与文化科普，连载「玉色十二讲」，累计 94 件作品，粉丝 18.3 万。从纹样与礼仪切入解读作品。',
+    '拾帧计划':'三位三维从业者组成的创作小组，累计 61 件作品，粉丝 12.9 万。教程附工程参数与模板下载。',
+    '二刷观察员':'逐帧复盘的观众型创作者，累计 128 件作品，粉丝 24.1 万。推理贴常被官方更新日志引用。',
+    '糖霜分镜':'从评论区成长起来的二创作者，累计 73 件作品，粉丝 9.8 万。以手绘分镜与定格短片为主。',
+    '声场记录':'声音创作者，专注国风器乐与空间音效，累计 52 件作品，粉丝 7.4 万。免费音效包被广泛使用。'
+  };
+  document.addEventListener('click',function(e){
+    var ab=e.target.closest('[data-author]');
+    if(ab){
+      var name=ab.getAttribute('data-author');
+      document.getElementById('authorTitle').textContent=name;
+      document.getElementById('authorDesc').textContent=authorInfo[name]||'作者信息整理中。';
+      openModal('authorModal');
+    }
+  });
+
+  /* 评论提交 */
+  document.getElementById('commentSend').addEventListener('click',function(){
+    var txt=document.getElementById('commentText');
+    if(!(txt.value||'').trim()){toast('请先写点什么再发送');return;}
+    txt.value='';closeAll();toast('评论已提交，审核后展示');
+  });
+
+  /* 投稿提交 */
+  document.getElementById('submitSend').addEventListener('click',function(){
+    var n=document.getElementById('submitName').value.trim();
+    var m=document.getElementById('submitMail').value.trim();
+    if(!n||!m){toast('昵称与邮箱都要填写');return;}
+    closeAll();toast('已收到投稿信息，将尽快联系你');
+    document.getElementById('submitName').value='';
+    document.getElementById('submitMail').value='';
+    document.getElementById('submitNote').value='';
+  });
+})();
+</script>
+</body>
+            </html>
